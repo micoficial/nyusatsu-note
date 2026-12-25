@@ -1,20 +1,20 @@
 {
-  "built": "2026年12月25日",
+  "built": "2026年12月26日",
   "base": "/nyusatsu-note/",
   "pages": 26687,
-  "bytes": 488097158,
+  "bytes": 487472906,
   "awards": 319089,
   "companies": 23113,
   "awardsLatest": "2026-12-24",
   "pportalAllUpdated": "2026-12-21",
   "notices": 43234,
-  "openNotices": 7424,
+  "openNotices": 6935,
   "orgs": 1554,
   "noticesLatest": "2026-12-25",
   "kkjFetch": {
     "days": 3,
-    "total": 870,
-    "added": 488,
+    "total": 423,
+    "added": 0,
     "updated": 0,
     "failed": []
   }
