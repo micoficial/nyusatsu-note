@@ -1,21 +1,15 @@
 {
-  "built": "2026年12月29日",
+  "built": "2026年12月30日",
   "base": "/nyusatsu-note/",
   "pages": 26696,
-  "bytes": 488649555,
+  "bytes": 488638352,
   "awards": 319202,
   "companies": 23119,
   "awardsLatest": "2026-12-25",
   "pportalAllUpdated": "2026-12-28",
   "notices": 44038,
-  "openNotices": 7527,
+  "openNotices": 7518,
   "orgs": 1557,
   "noticesLatest": "2026-12-28",
-  "kkjFetch": {
-    "days": 3,
-    "total": 122,
-    "added": 0,
-    "updated": 0,
-    "failed": []
-  }
+  "kkjFetch": "官公需ポータルから1日分も取れませんでした"
 }
